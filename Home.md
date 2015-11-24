@@ -4,7 +4,7 @@
 
 **Mm Components** adds custom functionality to WordPress, and helps bring your WordPress site to life. Use Mm Components as shortcodes on their own, or use it with [Visual Composer](http://vc.wpbakery.com/), a popular WordPress page builder. Most components come with widgets to make adding components to your widget areas a breeze.
 
-**Mm Components'** suit the needs of your project. See our developer's documentation for more information.
+Customize **Mm Components** to suit the needs of your project. See our developer's documentation for more information.
 
 ## Installing Mm Components
 
